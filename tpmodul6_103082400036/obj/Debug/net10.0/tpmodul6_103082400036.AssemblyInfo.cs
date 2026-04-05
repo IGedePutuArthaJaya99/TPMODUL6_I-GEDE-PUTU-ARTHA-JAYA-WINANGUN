@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("tpmodul6_103082400036")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ab7705272675fc35009c524cde570f2a344767dd")]
 [assembly: System.Reflection.AssemblyProductAttribute("tpmodul6_103082400036")]
 [assembly: System.Reflection.AssemblyTitleAttribute("tpmodul6_103082400036")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

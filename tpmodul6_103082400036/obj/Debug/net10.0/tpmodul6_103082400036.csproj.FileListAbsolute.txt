@@ -1,0 +1,15 @@
+D:\KONSTRUKSIPL\tpmodul6_103082400036\tpmodul6_103082400036\bin\Debug\net10.0\tpmodul6_103082400036.exe
+D:\KONSTRUKSIPL\tpmodul6_103082400036\tpmodul6_103082400036\bin\Debug\net10.0\tpmodul6_103082400036.deps.json
+D:\KONSTRUKSIPL\tpmodul6_103082400036\tpmodul6_103082400036\bin\Debug\net10.0\tpmodul6_103082400036.runtimeconfig.json
+D:\KONSTRUKSIPL\tpmodul6_103082400036\tpmodul6_103082400036\bin\Debug\net10.0\tpmodul6_103082400036.dll
+D:\KONSTRUKSIPL\tpmodul6_103082400036\tpmodul6_103082400036\bin\Debug\net10.0\tpmodul6_103082400036.pdb
+D:\KONSTRUKSIPL\tpmodul6_103082400036\tpmodul6_103082400036\obj\Debug\net10.0\tpmodul6_103082400036.GeneratedMSBuildEditorConfig.editorconfig
+D:\KONSTRUKSIPL\tpmodul6_103082400036\tpmodul6_103082400036\obj\Debug\net10.0\tpmodul6_103082400036.AssemblyInfoInputs.cache
+D:\KONSTRUKSIPL\tpmodul6_103082400036\tpmodul6_103082400036\obj\Debug\net10.0\tpmodul6_103082400036.AssemblyInfo.cs
+D:\KONSTRUKSIPL\tpmodul6_103082400036\tpmodul6_103082400036\obj\Debug\net10.0\tpmodul6_103082400036.csproj.CoreCompileInputs.cache
+D:\KONSTRUKSIPL\tpmodul6_103082400036\tpmodul6_103082400036\obj\Debug\net10.0\tpmodul6_103082400036.sourcelink.json
+D:\KONSTRUKSIPL\tpmodul6_103082400036\tpmodul6_103082400036\obj\Debug\net10.0\tpmodul6_103082400036.dll
+D:\KONSTRUKSIPL\tpmodul6_103082400036\tpmodul6_103082400036\obj\Debug\net10.0\refint\tpmodul6_103082400036.dll
+D:\KONSTRUKSIPL\tpmodul6_103082400036\tpmodul6_103082400036\obj\Debug\net10.0\tpmodul6_103082400036.pdb
+D:\KONSTRUKSIPL\tpmodul6_103082400036\tpmodul6_103082400036\obj\Debug\net10.0\tpmodul6_103082400036.genruntimeconfig.cache
+D:\KONSTRUKSIPL\tpmodul6_103082400036\tpmodul6_103082400036\obj\Debug\net10.0\ref\tpmodul6_103082400036.dll

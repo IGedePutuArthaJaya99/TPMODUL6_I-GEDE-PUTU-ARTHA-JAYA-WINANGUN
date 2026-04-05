@@ -3,8 +3,8 @@
   "WorkspaceRootPath": "D:\\KONSTRUKSIPL\\tpmodul6_103082400036\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{C92FB40A-9971-40BE-B198-5DBE5852F864}|tpmodul6_103082400036\\tpmodul6_103082400036.csproj|d:\\konstruksipl\\tpmodul6_103082400036\\tpmodul6_103082400036\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C92FB40A-9971-40BE-B198-5DBE5852F864}|tpmodul6_103082400036\\tpmodul6_103082400036.csproj|solutionrelative:tpmodul6_103082400036\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D0E98D3C-F94F-77E4-0CF6-FE218D9A5831}|tpmodul6_103082400036\\tpmodul6_103082400036.csproj|d:\\konstruksipl\\tpmodul6_103082400036\\tpmodul6_103082400036\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0E98D3C-F94F-77E4-0CF6-FE218D9A5831}|tpmodul6_103082400036\\tpmodul6_103082400036.csproj|solutionrelative:tpmodul6_103082400036\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -28,7 +28,7 @@
               "RelativeDocumentMoniker": "tpmodul6_103082400036\\Program.cs",
               "ToolTip": "D:\\KONSTRUKSIPL\\tpmodul6_103082400036\\tpmodul6_103082400036\\Program.cs",
               "RelativeToolTip": "tpmodul6_103082400036\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-05T10:42:36.944Z",
               "EditorCaption": ""
